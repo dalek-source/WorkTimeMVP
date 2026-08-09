@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Учет Времени</string>
+    <string name="total_worked">Отработано за месяц:</string>
+    <string name="remaining_to_norm">До нормы осталось:</string>
+    <string name="today">Сегодня</string>
+    <string name="reset_day">Сбросить день</string>
+    <string name="close">Закрыть</string>
+    <string name="add_time">Добавить время:</string>
+    <string name="plus_1h">+ 1 ч</string>
+    <string name="plus_30m">+ 30 м</string>
+    <string name="plus_15m">+ 15 м</string>
+    <string name="plus_10m">+ 10 м</string>
+</resources>
